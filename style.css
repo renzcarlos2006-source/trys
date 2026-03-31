@@ -1,0 +1,293 @@
+*{
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+     background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('travel3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header{
+    min-height: 100vh;
+   
+}
+ul{
+    display: flex;
+    list-style: none;
+    margin-top: 30px;
+    margin-right: 40px;
+    font-size: 18px;
+    justify-content: flex-end;
+}
+ul li{
+    display: inline-block;
+    padding-bottom: 10px;
+}
+ul li a{
+    display: inline-block;
+    text-decoration: none;
+    color: #ffff;
+    padding: 5px 20px;
+    transition: background-color 0.5s ease, transform 0.5s ease;
+    cursor: pointer;
+    border: 0;
+    border-radius: 10px;
+    font-weight: bold;
+}
+ul li a:hover{
+    background-color: #18c6c9;
+    transform: scale(1.1);
+
+}
+.main{
+    width: 100%;
+}
+.title{
+    position: absolute;
+    top: 30%;
+    right: 50%;
+    left: 20%;
+}
+
+.title h2{
+    color: #ffff;
+    font-weight: bold;
+    font-size: 60px;
+    text-align: left;
+}
+.sub-des{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.sub-des ul{
+    position: absolute;
+    padding: 0;
+    margin: 0;
+}
+.main ul li:hover .sub-des{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .sub-des ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .sub-des ul li{
+    padding: 2px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.hero{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.hero ul{
+    position: absolute;
+    padding: 0;
+    margin: 0;
+}
+.main ul li:hover .hero{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .hero ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .hero ul li{
+    padding: 2px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.hatdog{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.hatdog ul{
+    position: absolute;
+    margin: 0;
+    padding: 0;
+}
+.main ul li:hover .hatdog{
+    display: block;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .hatdog ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .hatdog ul li{
+    padding: 2px;
+    border-bottom: 1px #eee;
+    background: transparent;
+    transition: 0.3s ease;
+    text-align: left;
+    border-radius: 0px;
+}
+
+.nav.btn{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 70px;
+    position: absolute;
+    top: 20px;
+    right: 40px;
+}
+
+.title-btn{ 
+    background: #3498db;
+    color: #ffffff;
+    padding: 12px 5%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+.hi{
+    position: absolute;
+    top: 30%;
+    right: 40%;
+    left: 10%;
+}
+.hi h2{
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+    font-size: 60px;
+}
+.lowkey{
+    position: absolute;
+    top: 30%;
+    right: 40%;
+    left: 10%;
+}
+
+.lowkey h2{
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+    font-size: 60px;
+}
+.lowkey p{
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+    font-size: 20px;
+}
+.matcha{
+    position: absolute;
+    top: 30%;
+    right: 40%;
+    left: 10%; 
+}
+.matcha h2{
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+    font-size: 60px;
+}
+.matcha p{
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+    font-size: 20px;
+}
+.hi p{
+    color: #ffffff;
+    text-align: left;
+
+    font-size: 20px;
+}
+.blue{
+    text-align: center;
+    margin-top: 100px;
+}
+.blue h2{
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    font-size: 45px;
+    margin-left: 80px;
+}
+.mocha{
+    background-color: none;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    transition: transform 0.5 ease-in;
+    margin: 40px 0 0 5%;
+    width: 85%;
+    height: 50%;
+
+}
+.sea-salt{
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+}
+.content{
+    font-size: 18px;
+    color: #ffffff;
+    /* letter-spacing: 2px; */
+    text-align: justify;
+}
+.cloud{
+    width: 80%;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+
+.content p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.content a{
+    text-decoration: none;
+    
+}
+.backup{ 
+background: #3498db;
+    color: #ffffff;
+    padding: 12px 5%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
